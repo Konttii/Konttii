@@ -1,6 +1,8 @@
 <p align="center">
-  <img src="./assets/konti_banner.jpeg" alt="Konti! — Backend & Systems" width="100%" />
+  <img src="./assets/banner.gif" alt="Konti Banner" width="85%" />
 </p>
+
+<h1 align="center">Konti</h1>
 
 <p align="center">
   <img src="https://img.shields.io/badge/BACKEND-JAVA%20%2F%20SPRING-111216?style=for-the-badge&labelColor=1a1b20" alt="Backend Java / Spring" />
