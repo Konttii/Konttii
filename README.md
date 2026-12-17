@@ -77,13 +77,13 @@ By day, I build **Spring Boot** services, enterprise integrations, and Telegram 
 <h2 align="center">Connect</h2>
 
 <p align="center">
-  <a href="https://t.me/your_username" target="_blank">
+  <a href="https://t.me/Kont1i" target="_blank">
     <img src="https://img.shields.io/badge/TELEGRAM-111216?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" />
   </a>
   <a href="https://linkedin.com/in/your_profile" target="_blank">
     <img src="https://img.shields.io/badge/LINKEDIN-111216?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="mailto:your@email.com" target="_blank">
+  <a href="mailto:kuandyk0820@email.com" target="_blank">
     <img src="https://img.shields.io/badge/EMAIL-111216?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </p>
