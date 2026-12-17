@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/konti_banner.jpg" alt="Konti! — Backend & Systems" width="100%" />
+  <img src="./assets/konti_banner.jpeg" alt="Konti! — Backend & Systems" width="100%" />
 </p>
 
 <p align="center">
